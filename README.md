@@ -6,7 +6,6 @@ O projeto tem como objetivo principal a análise do "Spotify Tracks Dataset", a 
 Importante: Foi adicionado como opcional um script .py, então apenas foi adicionado a este repositório o arquivo .ipynb
 
 ## Informações sobre o Dataset
----
 Nome: Spotify Tracks Dataset
 Autor: MaharshiPandya
 Link: https://www.kaggle.com/datasets/maharshipandya/-spotify-tracks-dataset
