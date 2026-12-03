@@ -1,2 +1,6 @@
-# Análise Spotify Track: Quais as características mais desejáveis na música
-Projeto de análise de dados musicais utilizando python, feito originalmente no Google Colab, com foco no tratamento dos dados e análise de características das músicas para investigação de fatores relacionados à popularidade das faixas.
+# 🎵 Análise Spotify Track: Quais as características mais desejáveis na música
+Projeto de análise de dados musicais utilizando python, desenvolvido originalmente no Google Colab.
+
+O projeto tem como objetivo principal a análise do "Spotify Tracks Dataset", a fim de buscar e entender quais as características que tornam uma música mais desejável, portanto popular.
+
+
