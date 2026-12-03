@@ -11,4 +11,14 @@ Autor: MaharshiPandya <br>
 Link: https://www.kaggle.com/datasets/maharshipandya/-spotify-tracks-dataset <br>
 Data de acesso: 30/10/2026 <br>
 Tipo do arquivo: .CSV <br>
+Tamanho: 9MB <br>
+Informações sobre o projeto: O dataset foi utilizado por importação direta no colab <br>
+
+## Integrantes
+Eduardo Anjos
+Lucas Leoni
+Lucas Uzêda
+Paulo Henrique Pimentel
+Neemias Rodrigues Brás
+Sérgio Rodrigo Lordello de Araújo
 
