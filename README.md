@@ -22,3 +22,11 @@ Paulo Henrique Pimentel <br>
 Neemias Rodrigues Brás <br>
 Sérgio Rodrigo Lordello de Araújo <br>
 
+##Como executar o projeto
+
+1. Baixe o arquivo analise_spotify_track.ipynb
+2. Abra o google colab
+3. Na aba de arquivo, importe o arquivo que foi baixado
+4. Ao carregar o arquivo, se assegure de que as bibliotecas sejam instaladas corretamente, como demonstradas no código, ou você pode utilizar o arquivo requirements.txt presente nesse repositório
+5. Por fim, execute as células em sequência para o comportamento correto do código
+
