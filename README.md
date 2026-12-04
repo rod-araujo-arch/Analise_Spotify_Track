@@ -15,10 +15,10 @@ Tamanho: 9MB <br>
 Informações sobre o projeto: O dataset foi utilizado por importação direta no colab <br>
 
 ## Integrantes
-Eduardo Anjos
-Lucas Leoni
-Lucas Uzêda
-Paulo Henrique Pimentel
-Neemias Rodrigues Brás
-Sérgio Rodrigo Lordello de Araújo
+Eduardo Anjos <br>
+Lucas Leoni <br>
+Lucas Uzêda <br>
+Paulo Henrique Pimentel <br>
+Neemias Rodrigues Brás <br>
+Sérgio Rodrigo Lordello de Araújo <br>
 
