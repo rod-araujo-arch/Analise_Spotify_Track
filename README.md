@@ -22,7 +22,7 @@ Paulo Henrique Pimentel <br>
 Neemias Rodrigues Brás <br>
 Sérgio Rodrigo Lordello de Araújo <br>
 
-##Como executar o projeto
+## Como executar o projeto
 
 1. Baixe o arquivo analise_spotify_track.ipynb
 2. Abra o google colab
